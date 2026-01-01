@@ -1,0 +1,244 @@
+:root {
+  --Light-red: hsl(0, 100%, 67%);
+  --Orange-yellow: hsl(39, 100%, 56%);
+  --Green-teal: hsl(166, 100%, 37%);
+  --Cobalt-blue: hsl(234, 85%, 45%);
+
+  --Light-slate-blue : hsl(252, 100%, 67%);
+  --Light-royal-blue : hsl(241, 81%, 54%);
+
+  --Violet-blue : hsla(256, 72%, 46%, 1);
+  --Persian-blue : hsla(241, 72%, 46%, 0);
+  --White: hsl(0, 0%, 100%);
+  --Pale-blue: hsl(221, 100%, 96%);
+  --Light-lavender: hsl(241, 100%, 89%);
+  --Dark-gray-blue: hsl(224, 30%, 27%);
+}
+
+@font-face {
+  font-family: Grotesk;
+  src: url(assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+  font-family: Grotesk, sans-serif;
+  background-color: var(--White);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+.results {
+  background: linear-gradient(180deg, var(--Light-slate-blue), var(--Light-royal-blue));
+
+  height: 45%;
+  padding: 8%;
+  color: var(--Pale-blue);
+  border-radius: 0 0 30px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.results h1 {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.results .circle {
+  width: 35vw;
+  height: 35vw;
+  border-radius: 50%;
+  background: linear-gradient(
+    180deg,
+    var(--Violet-blue),
+    var(--Persian-blue) 95%
+  );
+  
+}
+
+.circle .score {
+  font-size: 3rem;
+  text-align: center;
+  font-weight: 800;
+  margin-top: 20%;
+}
+
+.results p:not(.score) {
+  text-align: center;
+  color: hsla(221, 100%, 96%, 0.6);
+}
+
+.results h2 {
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5%;
+  height: 55%;
+}
+
+.summary h2 {
+  font-size: 1.2rem;
+  font-weight: 300;
+  align-self: flex-start;
+  font-weight: 500;
+  margin-left: 5%;
+}
+
+.summary div {
+  width: 85%;
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--Light-slate-blue);
+  padding: .4rem;
+  border-radius: 10px;
+}
+
+.summary div p {
+  font-weight: 700;
+  color: var(--Light-lavender);
+}
+
+.summary button {
+  width: 85%;
+  border: none;
+  background-color: var(--Dark-gray-blue);
+  padding: 1rem;
+  border-radius: 20px;
+  color: var(--Pale-blue);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.summary button:hover {
+  background-color: var(--Light-slate-blue);
+}
+
+.summary button:active {
+  background: linear-gradient(180deg, var(--Light-slate-blue), var(--Light-royal-blue));
+}
+
+.bottom {
+  margin-bottom: 0.5rem;
+}
+
+.black {
+  color: black;
+}
+
+.reaction {
+  color: var(--Light-red);
+}
+
+.memory {
+  color: var(--Orange-yellow);
+}
+
+.verbal {
+  color: var(--Green-teal);
+}
+
+.visual {
+  color: var(--Cobalt-blue);
+}
+
+div:has(.reaction) {
+  background: linear-gradient(
+    90deg,
+    hsla(0, 100%, 67%, .2),
+    var(--Persian-blue)
+  );
+}
+
+div:has(.memory) {
+  background: linear-gradient(
+    90deg,
+    hsla(39, 100%, 56%, .2),
+    var(--Persian-blue)
+  );
+}
+
+div:has(.visual) {
+  background: linear-gradient(
+    90deg,
+    hsla(166, 100%, 37%, .2),
+    var(--Persian-blue)
+  );
+}
+
+div:has(.verbal) {
+  background: linear-gradient(
+    90deg,
+    hsla(234, 85%, 45%, .2),
+    var(--Persian-blue)
+  );
+}
+
+@media screen and (min-width: 550px) {
+  body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Pale-blue);
+  }
+
+  .container {
+    flex-direction: row;
+    height: 60%;
+    width: 80%;
+    border-radius: 2.3rem;
+    background-color: var(--White);
+  }
+
+  .results {
+    width: 45%;
+    height: 100%;
+    border-radius: 2.3rem;
+  }
+
+  .results h1 {
+    margin-top: -1rem;
+    padding-bottom: 1rem;
+  }
+
+  .summary {
+    width: 55%;
+    height: 100%;
+  }
+
+  .results .circle {
+    width: 10rem;
+    height: 10rem;
+    margin-bottom: 2rem;
+  }
+
+  .summary div {
+    padding: .6rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .container {
+    width: 60%;
+  }
+}
