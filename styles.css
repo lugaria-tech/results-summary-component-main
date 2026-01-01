@@ -163,7 +163,7 @@ html {
 div:has(.reaction) {
   background: linear-gradient(
     90deg,
-    hsla(0, 100%, 67%, .2),
+    hsla(0, 100%, 67%, .1),
     var(--Persian-blue)
   );
 }
@@ -171,7 +171,7 @@ div:has(.reaction) {
 div:has(.memory) {
   background: linear-gradient(
     90deg,
-    hsla(39, 100%, 56%, .2),
+    hsla(39, 100%, 56%, .1),
     var(--Persian-blue)
   );
 }
@@ -179,7 +179,7 @@ div:has(.memory) {
 div:has(.visual) {
   background: linear-gradient(
     90deg,
-    hsla(166, 100%, 37%, .2),
+    hsla(234, 85%, 45%, .1),
     var(--Persian-blue)
   );
 }
@@ -187,7 +187,7 @@ div:has(.visual) {
 div:has(.verbal) {
   background: linear-gradient(
     90deg,
-    hsla(234, 85%, 45%, .2),
+    hsla(166, 100%, 37%, .1),
     var(--Persian-blue)
   );
 }
